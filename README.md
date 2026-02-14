@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AutoMem AI — Autonomous Multi-Agent System
 
 A fully autonomous, zero-interaction personal memory system.  
@@ -107,3 +108,6 @@ Meeting discussed Q1 hiring targets and ML pipeline improvements...
 **q1_roadmap.pdf** (PDF)
 > Both documents reference the same ML pipeline initiative from January planning.
 ```
+=======
+# ai_minds
+>>>>>>> 3ad733d491e5854bbce46445b0a0f3889caf809c
